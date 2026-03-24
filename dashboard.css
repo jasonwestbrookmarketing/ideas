@@ -1,0 +1,63 @@
+/* Login Page */
+.hl_login--header {
+	background: #293745;
+	padding-top: 80px;
+	margin-bottom: 0;
+	padding-bottom: 40px;
+	border: none;
+}
+body {
+	background-color: #293745;
+}
+.hl_login--header .container-fluid {
+	justify-content: center;
+}
+.hl_login--body {
+	background: #293745;
+	height: 100vh;
+}
+.hl_login--body .card {
+	border-radius: 25px;
+}
+.hl_login--body button {
+	background-color: #293745;
+	color: white;
+	border-radius: 50px;
+	padding: 15px 15px;
+}
+.hl_login--body button:hover {
+	background-color: #33495c;
+	color: #ffffff;
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Sidebar Background — Agency */
+.sidebar-v2-agency #sidebar-v2 .default-bg-color,
+.sidebar-v2-agency #sidebar-v2.default-bg-color,
+/* Sidebar Background — Locations */
+.sidebar-v2-location #sidebar-v2 .default-bg-color,
+.sidebar-v2-location #sidebar-v2.default-bg-color {
+	background: #293745;
+}
+
+/* Hover State — Agency */
+.sidebar-v2-agency #sidebar-v2 .hl_nav-header nav a:hover:not(.active),
+.sidebar-v2-agency #sidebar-v2 .hl_nav-header-without-footer nav a:hover,
+.sidebar-v2-agency #sidebar-v2 .hl_nav-settings nav a:hover,
+/* Hover State — Locations */
+.sidebar-v2-location #sidebar-v2 .hl_nav-header nav a:hover,
+.sidebar-v2-location #sidebar-v2 .hl_nav-settings nav a:hover,
+.sidebar-v2-location #sidebar-v2 .hl_nav-header-without-footer nav a:hover {
+	background: #33495c;
+}
+
+/* Active State — Agency */
+.sidebar-v2-agency #sidebar-v2 .hl_nav-header nav a.active,
+.sidebar-v2-agency #sidebar-v2 .hl_nav-header-without-footer nav a.active,
+/* Active State — Locations */
+.sidebar-v2-location #sidebar-v2 .hl_nav-header nav a.active,
+.sidebar-v2-location #sidebar-v2 .hl_nav-settings nav a.active,
+.sidebar-v2-location #sidebar-v2 .hl_nav-header-without-footer nav a.active {
+	cursor: not-allowed;
+	background: #3d5a75;
+}
